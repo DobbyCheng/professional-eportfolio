@@ -1,0 +1,11 @@
+# Only these intended public files may be tracked. Review before force-adding anything.
+/*
+!/.gitignore
+!/index.html
+!/styles.css
+!/script.js
+!/README.md
+!/.nojekyll
+!/assets/
+/assets/*
+!/assets/resume.pdf
